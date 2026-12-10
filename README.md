@@ -1,0 +1,2 @@
+# newsmaker-assets
+newsmaker-assets
